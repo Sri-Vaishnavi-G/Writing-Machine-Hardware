@@ -57,4 +57,4 @@ This repository documents an early foundational Diploma (1st-year) hardware buil
 
 ## Contributors
 - **Gottumukkala Sri Vaishnavi** ([@Sri-Vaishnavi-G](https://github.com/Sri-Vaishnavi-G)) — Mechanical assembly, hardware wiring, and documentation
-- **Sri Vidya** ([@teammate-username](https://github.com/Srividya1089)) — Mechanical assembly, component integration, and hardware testing
+- **Sri Vidya** ([@Srividya1089](https://github.com/Srividya1089)) — Mechanical assembly, component integration, and hardware testing
