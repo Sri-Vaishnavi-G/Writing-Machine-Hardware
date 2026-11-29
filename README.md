@@ -1,4 +1,4 @@
-# Automated Writing Machine (Hardware Prototype)
+# Writing Machine (Hardware Prototype)
 
 ![Status](https://img.shields.io/badge/Status-Hardware%20Prototype-orange)
 ![Microcontroller](https://img.shields.io/badge/Controller-Arduino%20Uno-00979D?logo=arduino&logoColor=white)
