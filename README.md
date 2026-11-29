@@ -1,7 +1,8 @@
 # Writing Machine (Hardware Prototype)
 
 ![Status](https://img.shields.io/badge/Status-Hardware%20Prototype-orange)
-![Microcontroller](https://img.shields.io/badge/Controller-Arduino%20Uno-00979D?logo=arduino&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Arduino%20Uno-00979D?logo=arduino&logoColor=white)
+![Domain](https://img.shields.io/badge/Domain-Embedded%20Systems%20%7C%20Mechatronics-6F42C1)
 ![Milestone](https://img.shields.io/badge/Built-Diploma%201st%20Year-blue)
 
 > Mechanical assembly and electromechanical hardware prototype for an automated 2-axis CNC pen plotter built around the Arduino Uno microcontroller.
